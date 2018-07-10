@@ -1,4 +1,4 @@
 Welcome to the campfirejs wiki!
 
-* [[Contributing]]
-* [[Code of Conduct]]
+* Learn how to go about [[Contributing]]
+* Review our welcoming [[Code of Conduct]]
